@@ -1,0 +1,490 @@
+Experimental Investigation and Optimization of Wood-Based Filament for FDM 3D Printing
+
+This is a research-based mechanical engineering project, not just a 3D printing project. The goal is to improve the print quality and mechanical properties of wood-based PLA filament by optimizing printing parameters.
+
+1. Project Aim
+
+To experimentally investigate how different FDM printing parameters affect the performance of wood-based PLA filament and determine the optimum settings for maximum strength and best surface finish.
+
+2. Problem Statement
+
+Wood-based PLA filament is eco-friendly and biodegradable, but compared to normal PLA it has
+
+Lower tensile strength
+Poor layer adhesion
+Rough surface
+High nozzle clogging probability
+More printing defects
+
+Therefore,
+
+We need to optimize the printing parameters so that wood filament can be used in engineering and decorative applications.
+
+3. Research Gap
+
+Most previous research
+
+studied normal PLA
+studied ABS
+studied PETG
+
+Very few papers optimize
+
+Wood PLA
+Indian climatic conditions
+Affordable desktop printers
+Multiple mechanical properties together
+
+This becomes your research contribution.
+
+4. Objectives
+Study Wood PLA filament characteristics.
+Print ASTM standard specimens.
+Change different FDM parameters.
+Perform mechanical testing.
+Compare results.
+Find optimum settings.
+Recommend parameters for industry.
+5. Scope
+
+The study is limited to
+
+Wood PLA filament
+FDM Printer
+Tensile strength
+Surface Roughness
+Dimensional Accuracy
+Print Time
+Material Consumption
+6. Materials Required
+Hardware
+
+FDM Printer
+
+Examples
+
+Ender 3
+Creality K1
+Any 0.4 mm nozzle printer
+
+Wood PLA Filament
+
+Diameter
+
+1.75 mm
+
+Wood content
+
+15–30%
+
+Testing Machine
+
+Universal Testing Machine
+
+(UTM)
+
+Surface Roughness Tester
+
+(Optional)
+
+Digital Vernier
+
+Digital Weighing Machine
+
+Computer
+
+Software
+
+Ultimaker Cura
+PrusaSlicer
+SolidWorks
+Fusion 360
+7. Independent Variables
+
+These are the parameters you will change.
+
+A
+
+Nozzle Temperature
+
+180°C
+
+190°C
+
+200°C
+
+210°C
+
+B
+
+Layer Height
+
+0.10 mm
+
+0.20 mm
+
+0.30 mm
+
+C
+
+Print Speed
+
+40
+
+50
+
+60 mm/s
+
+D
+
+Infill Density
+
+20%
+
+50%
+
+80%
+
+100%
+
+E
+
+Printing Orientation
+
+Horizontal
+
+Vertical
+
+45°
+
+F
+
+Cooling Fan
+
+ON
+
+OFF
+
+8. Dependent Variables
+
+These are the outputs.
+
+Measure
+
+Tensile Strength
+Young's Modulus
+Elongation
+Surface Roughness
+Weight
+Print Time
+Dimensional Accuracy
+9. ASTM Standards
+
+Tensile
+
+ASTM D638 Type IV
+
+Flexural
+
+ASTM D790
+
+Compression
+
+ASTM D695
+
+Impact
+
+ASTM D256
+
+10. Experimental Design
+
+Instead of random testing,
+
+Use
+
+Taguchi Method
+
+Example
+
+L9 Orthogonal Array
+
+Experiment	Temperature	Speed	Layer Height
+1	190	40	0.10
+2	190	50	0.20
+3	190	60	0.30
+4	200	40	0.20
+5	200	50	0.30
+6	200	60	0.10
+7	210	40	0.30
+8	210	50	0.10
+9	210	60	0.20
+
+Only 9 experiments instead of 27.
+
+11. Workflow
+
+Literature Review
+
+↓
+
+Material Selection
+
+↓
+
+Design ASTM Specimen
+
+↓
+
+Slice Model
+
+↓
+
+Print Specimens
+
+↓
+
+Mechanical Testing
+
+↓
+
+Collect Data
+
+↓
+
+Statistical Analysis
+
+↓
+
+Optimization
+
+↓
+
+Conclusion
+
+12. Mechanical Tests
+Tensile Test
+
+UTM
+
+Outputs
+
+Ultimate Tensile Strength
+
+Yield Strength
+
+Young's Modulus
+
+Elongation
+
+Flexural Test
+
+Three-point bending
+
+Outputs
+
+Maximum Flexural Stress
+
+Flexural Modulus
+
+Compression Test
+
+Compression Strength
+
+Surface Roughness
+
+Ra
+
+Rz
+
+Density
+
+Mass
+
+Volume
+
+Water Absorption
+
+Weight before
+
+Weight after
+
+13. Mathematical Equations
+Tensile Strength
+σ=
+A
+F
+	​
+
+Strain
+ϵ=
+L
+ΔL
+	​
+
+Young's Modulus
+E=
+ϵ
+σ
+	​
+
+Density
+ρ=
+V
+m
+	​
+
+14. Optimization Techniques
+
+Best
+
+Taguchi Method
+
+Also use
+
+ANOVA
+
+Regression Analysis
+
+Response Surface Methodology
+
+Grey Relational Analysis
+
+TOPSIS
+
+15. Software Required
+
+SolidWorks
+
+Design Specimen
+
+Ultimaker Cura
+
+Generate G-code
+
+Universal Testing Machine Software
+
+Testing
+
+Minitab
+
+ANOVA
+
+Taguchi
+
+Regression
+
+Excel
+
+Graphs
+
+16. Expected Results
+
+Higher temperature
+
+↓
+
+Better layer adhesion
+
+↓
+
+Higher tensile strength
+
+Lower layer height
+
+↓
+
+Better surface finish
+
+↓
+
+Longer print time
+
+Lower speed
+
+↓
+
+Better quality
+
+↓
+
+Less defects
+
+Higher infill
+
+↓
+
+Higher strength
+
+↓
+
+More material
+
+17. Possible Innovations
+
+You can extend the project by:
+
+Comparing wood PLA with normal PLA.
+Testing different wood percentages (10%, 20%, 30%).
+Using bamboo- or coconut-fiber PLA.
+Applying AI models to predict tensile strength.
+Building a print-quality prediction system.
+18. AI Integration (Highly Recommended)
+
+Instead of only optimization, add an AI model.
+
+Inputs
+Nozzle temperature
+Bed temperature
+Layer height
+Print speed
+Infill density
+Cooling fan
+Printing orientation
+Outputs
+Tensile strength
+Surface roughness
+Print time
+Dimensional accuracy
+
+Possible models:
+
+Linear Regression (baseline)
+Random Forest Regressor
+XGBoost
+Artificial Neural Network (ANN)
+
+This allows users to predict print quality before printing.
+
+19. Viva Questions
+
+Be prepared to answer:
+
+Why did you choose wood PLA instead of PLA?
+Why is wood PLA environmentally friendly?
+What causes nozzle clogging?
+Why use ASTM D638?
+What is FDM?
+Why optimize parameters?
+What is infill density?
+Why use Taguchi instead of full factorial experiments?
+What is ANOVA?
+Why is layer height important?
+What are the limitations of your study?
+How can AI improve FDM printing?
+20. Final-Year Project Deliverables
+
+By the end of the project, you should have:
+
+A comprehensive literature review (30–50 papers).
+CAD models of ASTM specimens.
+Slicer profiles for all experiments.
+Printed test specimens.
+Mechanical testing data.
+Statistical analysis (Taguchi + ANOVA).
+AI prediction model with accuracy metrics.
+Graphs and charts.
+Final report (80–120 pages).
+Conference-paper-ready results.
+To make your project stand out at the IIT level
+
+Don't stop at optimization. Develop a machine-learning model that predicts the tensile strength and surface roughness from the selected printing parameters. Validate it using experimental data and compare its predictions with actual test results. This combination of experimental investigation + statistical optimization + AI-based prediction is current, publishable, and significantly stronger than a standard undergraduate project.
